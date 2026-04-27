@@ -1,0 +1,8 @@
+name: hola a todos desde actions
+on: [push] 
+jobs:
+saludar:
+runs-on: ubuntu-latest
+steps:
+-name: muestra mensaje hola mundo
+run: hecho "hola mundo, desde el grupo primero 3"
